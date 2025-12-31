@@ -1,0 +1,315 @@
+*{
+  margin: 0px;
+  padding: 0px;
+  font-family: sans-serif;
+  box-sizing: border-box;
+  text-decoration: none;
+}
+.container{
+  max-width: 100%;
+  height: 60px;
+  background-color:#131921;
+  display: flex;
+  align-items: center;
+
+}
+.border{
+  border: 2px solid transparent;
+}
+.border:hover{
+  border: 2px solid white;
+}
+.navbar-left{
+width:220px ;
+display: flex;
+align-items: center;
+/* gap: 10px; */
+}
+.nav-logo{
+ width: 120px;
+ height: 50px;
+}
+.logo{
+width: 100%;
+height: 100%;
+background-image: url("https://freelogopng.com/images/all_img/1688364329amazon-logo-png-white.png");
+background-size: contain;
+background-repeat: no-repeat;
+background-position: center;
+background-color:#131921 ;
+color: white;
+justify-content: center;
+padding: 10px;
+}
+.nav-address{
+  width: 90px;
+  height: 50px;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+}
+.location i{
+/* position: relative; */
+/* top: 20px; */
+border-bottom: 5px;
+margin-top: 12px;
+color: #ccc;
+}
+
+.adress-part-two p{
+  width: 55px;
+ font-size: 12px;
+ color: #cccccc;
+ padding-top: 8px;
+ /* margin: 15px; */
+}
+.adress-part-two span{
+  font-size: 14px;
+ color: #ffffff; 
+}
+/* navbar-middle */
+.nav-bar-middle{
+  width: 1000px;
+  height: 50px;
+ display: flex;
+ align-items: center;
+ justify-content: space-evenly;
+}
+.nav-search{
+  width: 100%;
+  height: 90%;
+  margin: 0 10px;
+  display: flex;
+  align-items: center;
+  border: none;
+   border: 2px solid transparent;
+
+}
+.nav-search:hover{
+  border: 2px solid #febd69;
+  border-radius: 8px;
+}
+.nav-search-select{
+  width: 50px;
+  height: 100%;
+  border-top-left-radius: 5px;
+  border-bottom-left-radius: 5px;
+  background-color: #e6e6e6;
+  /* padding: 5px; */
+  text-align: center;
+  font-size: 14px;
+  border: none;
+}
+.nav-search-input{
+  width: 1000px;
+  height: 100%;
+  border: none;
+  text-decoration: none;
+  font-size: 1rem;
+  
+
+}
+.search-icon{
+   width: 50px;
+  height: 100%;
+  font-size: 16px;
+  font-weight: bold;
+  border-top-right-radius: 5px;
+  border-bottom-right-radius: 5px;
+  background-color: #febd69;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.nav-bar-right{
+  width: 500px;
+  margin-left: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  /* background-color: pink; */
+}
+.flag{
+  width: 80px;
+  height: 55px;
+  display: flex;
+  align-items: center;
+  color: #ccc;
+  /* margin: 15px; */
+}
+.flag-select{
+  background-color: transparent;
+  color: #ccc;
+  border: none;
+}
+.sign-in{
+  width: auto;
+  padding: 5px;
+  height: 50px;
+  color: #ffffff;
+}
+.sign-in p{
+ font-size: 12px;
+}
+.sign-in select{
+font-size: 14px;
+background-color: transparent;
+color: #ffffff;
+border: none;
+}
+.order{
+  width: auto;
+  padding: 2px;
+  height: 50px;
+  color: #ffffff;
+}
+.order p{
+  font-size: 12px;
+}
+.order span{
+  font-size: 14 px;
+}
+/* Second hedder */
+.nav2{
+  width: 100%;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  background-color: #232f3e;
+}
+.nav2 ul {
+  /* width: 100%; */
+  /* height: 50px; */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  list-style: none;
+  color: white;
+  padding: 20px;
+  gap: 15px;
+}
+
+.nav2  li{
+  font-size: 14px;
+  font-weight: 500;
+  height: 45px; 
+  text-align: center; 
+  padding:  15px 10px;
+  border: 1px solid transparent;
+    cursor: pointer;
+
+}
+.nav li:hover{
+  border: 1px solid white;
+}
+/* hero section3 */
+
+.hero-section{
+  width: 1500px;
+  height: 180px;
+  background-image: url(images/26Deals_WinterSale_13700_LP_Header_ShopAll.jpg);
+  margin:  0px 18px;
+}
+/* section 4 */
+.section4{
+  width: 15oopx;
+  height: 700px;
+  /* padding: 5px; */
+  margin: 30px;
+  /* display: flex; */
+  /* align-items: center; */
+  /* background-color: aquamarine; */
+}
+.heading{
+  margin-top: 30px;
+}
+.boxing{
+  width:1450px ;
+  height:250px ;
+  margin-top: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  /* background-color: #febd69; */
+}
+.box{
+  width: 150px;
+  height: 150px;
+  background-color: #f6f2ef;
+  border-radius: 5px;
+  margin: 5px 0px;
+}
+.box img{
+  width: 100%;
+  height: 100%;
+  border-radius: 5px;
+}
+.boxing span{
+  display: block;
+  text-align: center;
+}
+.content-box{
+   width:1450px ;
+  height:50px ;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  /* background-color: #9ccd84; */
+}
+.content{
+   width: 150px;
+  height: 30px;
+  /* background-color: #f6f2ef; */
+  /* border-radius: 5px; */
+  margin: 5px 0px;
+  text-align: center;
+}
+/* Section 5 */
+.Section-five{
+  width: 100%;
+  height: 150px;
+  text-align: center;
+  /* margin-top: 50px ; */
+  padding-top: 50px;
+  /* display: flex; */
+}
+.Section-five button{
+  width: 230px;
+ background-color: #ffd814;
+ border: none;
+ border-radius: 10px;
+ padding: 8px;
+ cursor: pointer;
+}
+/* section-six */
+.section-six{
+  margin-top: 50px;
+  width: 100%;
+  height: 50px;
+  background-color: #37475a;
+  color: #ffffff;
+  text-align: center;
+  padding: 15px;
+}
+/* footer */
+.main-footer{
+  width: 100%;
+  height: 400px;
+  background-color: #232f3e;
+  display: flex;
+  justify-content: space-evenly;
+}
+.box-footer{
+  width: 23%;
+  height: 80px;
+  padding: 40px;
+}
+.box-footer h4{
+  /* display: block; */
+  color: white;
+}
+.box-footer a{
+  display: block;
+  color: #ccc;
+  line-height: 30px;
+}
